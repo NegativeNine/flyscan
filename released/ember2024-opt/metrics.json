@@ -1,0 +1,335 @@
+{
+  "dataset": "EMBER2024 feature version 3",
+  "execution_memory": {
+    "already_resident_bytes": 2073449739,
+    "effective_budget_bytes": 28427464356,
+    "estimated_peak_bytes": 19755029152,
+    "limitations": "preflight estimate, not a reservation; OS and native-library allocation can vary",
+    "memory": {
+      "available_bytes": 32942518272,
+      "cgroup_limited": false,
+      "swap_disabled_by_application": false,
+      "swap_total_bytes": 104001257472,
+      "total_bytes": 66158669824
+    },
+    "native_threads": 8,
+    "plan": {
+      "components_bytes": {
+        "fixed_overhead_reserve": 268435456,
+        "labels_indices_scores_and_shuffle": 16866048,
+        "lightgbm_input_float32": 1353500352,
+        "lightgbm_native_estimate": 4597371968,
+        "normalized_inputs_float64": 2707000704,
+        "parallel_batch_workspace": 1407221760,
+        "parallel_head_workspace": 436731904,
+        "source_numeric_arrays_and_metadata": 2073449739,
+        "standardized_neural_features_float64": 4317708288
+      },
+      "estimated_peak_bytes": 19755029152,
+      "feature_dimension": 2568,
+      "neural_batch_size": 64,
+      "neurons": 2048,
+      "note": "conservative allocation estimate, not measured peak RSS; LightGBM native memory is approximate",
+      "rows": 131766,
+      "safety_factor": 1.15
+    },
+    "requested_budget_gib": 40.0,
+    "stage": "training",
+    "storage": "anonymous RAM; no disk-backed working arrays",
+    "workers": 8
+  },
+  "holdouts_evaluated": false,
+  "limits": [
+    "Exact SHA deduplication, not family-held-out evaluation",
+    "Historical benchmark, not current-production efficacy",
+    "No benefit unique to biological topology established without matched topology controls"
+  ],
+  "operating_points": {
+    "0.0001": {
+      "baseline": {
+        "accuracy": 0.6601723090122619,
+        "average_precision": 0.9780266793181948,
+        "benign": 13980,
+        "false_positive_rate": 7.15307582260372e-05,
+        "false_positive_rate_interval": {
+          "lower": 1.8110003618743382e-06,
+          "method": "Clopper-Pearson 95%; assumes independent benign samples",
+          "upper": 0.000398478717888508
+        },
+        "fn": 9505,
+        "fp": 1,
+        "malicious": 13993,
+        "precision": 0.9997772332368011,
+        "recall": 0.3207317944686629,
+        "roc_auc": 0.9752413453814583,
+        "samples": 27973,
+        "threshold": 0.9582521000908926,
+        "tn": 13979,
+        "tp": 4488
+      },
+      "fly": {
+        "accuracy": 0.596682515282594,
+        "average_precision": 0.956098885600324,
+        "benign": 13980,
+        "false_positive_rate": 7.15307582260372e-05,
+        "false_positive_rate_interval": {
+          "lower": 1.8110003618743382e-06,
+          "method": "Clopper-Pearson 95%; assumes independent benign samples",
+          "upper": 0.000398478717888508
+        },
+        "fn": 11281,
+        "fp": 1,
+        "malicious": 13993,
+        "precision": 0.9996314043494287,
+        "recall": 0.19381119130994068,
+        "roc_auc": 0.9520966900781271,
+        "samples": 27973,
+        "threshold": 0.9773955458234498,
+        "tn": 13979,
+        "tp": 2712
+      },
+      "lightgbm": {
+        "accuracy": 0.8044185464555107,
+        "average_precision": 0.9924828548039688,
+        "benign": 13980,
+        "false_positive_rate": 7.15307582260372e-05,
+        "false_positive_rate_interval": {
+          "lower": 1.8110003618743382e-06,
+          "method": "Clopper-Pearson 95%; assumes independent benign samples",
+          "upper": 0.000398478717888508
+        },
+        "fn": 5470,
+        "fp": 1,
+        "malicious": 13993,
+        "precision": 0.9998826841858283,
+        "recall": 0.6090902594154219,
+        "roc_auc": 0.9917889202111785,
+        "samples": 27973,
+        "threshold": 0.9954765790117879,
+        "tn": 13979,
+        "tp": 8523
+      }
+    },
+    "0.001": {
+      "baseline": {
+        "accuracy": 0.771994423193794,
+        "average_precision": 0.9780266793181948,
+        "benign": 13980,
+        "false_positive_rate": 0.0009298998569384836,
+        "false_positive_rate_interval": {
+          "lower": 0.0004952224679426976,
+          "method": "Clopper-Pearson 95%; assumes independent benign samples",
+          "upper": 0.0015896321216334773
+        },
+        "fn": 6365,
+        "fp": 13,
+        "malicious": 13993,
+        "precision": 0.9982986520088993,
+        "recall": 0.5451297077109983,
+        "roc_auc": 0.9752413453814583,
+        "samples": 27973,
+        "threshold": 0.8739443747212747,
+        "tn": 13967,
+        "tp": 7628
+      },
+      "fly": {
+        "accuracy": 0.6474815000178744,
+        "average_precision": 0.956098885600324,
+        "benign": 13980,
+        "false_positive_rate": 0.0009298998569384836,
+        "false_positive_rate_interval": {
+          "lower": 0.0004952224679426976,
+          "method": "Clopper-Pearson 95%; assumes independent benign samples",
+          "upper": 0.0015896321216334773
+        },
+        "fn": 9848,
+        "fp": 13,
+        "malicious": 13993,
+        "precision": 0.9968734968734969,
+        "recall": 0.2962195383405989,
+        "roc_auc": 0.9520966900781271,
+        "samples": 27973,
+        "threshold": 0.9568013403188643,
+        "tn": 13967,
+        "tp": 4145
+      },
+      "lightgbm": {
+        "accuracy": 0.8555035212526365,
+        "average_precision": 0.9924828548039688,
+        "benign": 13980,
+        "false_positive_rate": 0.0009298998569384836,
+        "false_positive_rate_interval": {
+          "lower": 0.0004952224679426976,
+          "method": "Clopper-Pearson 95%; assumes independent benign samples",
+          "upper": 0.0015896321216334773
+        },
+        "fn": 4029,
+        "fp": 13,
+        "malicious": 13993,
+        "precision": 0.9986970031071465,
+        "recall": 0.7120703208747231,
+        "roc_auc": 0.9917889202111785,
+        "samples": 27973,
+        "threshold": 0.9861611149802061,
+        "tn": 13967,
+        "tp": 9964
+      }
+    },
+    "0.01": {
+      "baseline": {
+        "accuracy": 0.8601151109998928,
+        "average_precision": 0.9780266793181948,
+        "benign": 13980,
+        "false_positive_rate": 0.00994277539341917,
+        "false_positive_rate_interval": {
+          "lower": 0.008364967100149797,
+          "method": "Clopper-Pearson 95%; assumes independent benign samples",
+          "upper": 0.011729257582407697
+        },
+        "fn": 3774,
+        "fp": 139,
+        "malicious": 13993,
+        "precision": 0.9865804209306815,
+        "recall": 0.7302937182877153,
+        "roc_auc": 0.9752413453814583,
+        "samples": 27973,
+        "threshold": 0.7131077144932718,
+        "tn": 13841,
+        "tp": 10219
+      },
+      "fly": {
+        "accuracy": 0.7831480356057627,
+        "average_precision": 0.956098885600324,
+        "benign": 13980,
+        "false_positive_rate": 0.00994277539341917,
+        "false_positive_rate_interval": {
+          "lower": 0.008364967100149797,
+          "method": "Clopper-Pearson 95%; assumes independent benign samples",
+          "upper": 0.011729257582407697
+        },
+        "fn": 5927,
+        "fp": 139,
+        "malicious": 13993,
+        "precision": 0.9830591102985984,
+        "recall": 0.5764310726791967,
+        "roc_auc": 0.9520966900781271,
+        "samples": 27973,
+        "threshold": 0.8355506160942935,
+        "tn": 13841,
+        "tp": 8066
+      },
+      "lightgbm": {
+        "accuracy": 0.9320416115539985,
+        "average_precision": 0.9924828548039688,
+        "benign": 13980,
+        "false_positive_rate": 0.00994277539341917,
+        "false_positive_rate_interval": {
+          "lower": 0.008364967100149797,
+          "method": "Clopper-Pearson 95%; assumes independent benign samples",
+          "upper": 0.011729257582407697
+        },
+        "fn": 1762,
+        "fp": 139,
+        "malicious": 13993,
+        "precision": 0.9887631366208569,
+        "recall": 0.8740798970914029,
+        "roc_auc": 0.9917889202111785,
+        "samples": 27973,
+        "threshold": 0.8669012389467797,
+        "tn": 13841,
+        "tp": 12231
+      }
+    }
+  },
+  "peak_process_rss_bytes": null,
+  "phase_seconds": {
+    "input_normalization_seconds": 2.3843044999521226,
+    "lightgbm_seconds": 70.87675269995816,
+    "load_seconds": 0.02797709999140352,
+    "neural_normalization_seconds": 2.374419300002046,
+    "readout_training_seconds": 45.11404060001951,
+    "reservoir_seconds": 6.751522500067949
+  },
+  "split": {
+    "cutoff_inclusive": "2024-07-07",
+    "metadata_is_not_input": true,
+    "method": "latest whole collection weeks from official training files; no week spans both partitions",
+    "requested_cutoff": null,
+    "requested_validation_fraction": 0.2,
+    "test_policy": "official test and challenge never used for fitting, epoch selection, or thresholds",
+    "train_samples": 103793,
+    "validation_samples": 27973
+  },
+  "synthetic_brain": false,
+  "task": "static-file malicious/benign classification",
+  "total_seconds": 127.94930019997992,
+  "training_data_kind": "ember2024",
+  "training_dataset_id": "bb48c56f554f80d9722593562ce3e5310e7a91b214cbc28226cdb059f8546313",
+  "validation": {
+    "baseline": {
+      "accuracy": 0.771994423193794,
+      "average_precision": 0.9780266793181948,
+      "benign": 13980,
+      "false_positive_rate": 0.0009298998569384836,
+      "false_positive_rate_interval": {
+        "lower": 0.0004952224679426976,
+        "method": "Clopper-Pearson 95%; assumes independent benign samples",
+        "upper": 0.0015896321216334773
+      },
+      "fn": 6365,
+      "fp": 13,
+      "malicious": 13993,
+      "precision": 0.9982986520088993,
+      "recall": 0.5451297077109983,
+      "roc_auc": 0.9752413453814583,
+      "samples": 27973,
+      "threshold": 0.8739443747212747,
+      "tn": 13967,
+      "tp": 7628
+    },
+    "fly": {
+      "accuracy": 0.6474815000178744,
+      "average_precision": 0.956098885600324,
+      "benign": 13980,
+      "false_positive_rate": 0.0009298998569384836,
+      "false_positive_rate_interval": {
+        "lower": 0.0004952224679426976,
+        "method": "Clopper-Pearson 95%; assumes independent benign samples",
+        "upper": 0.0015896321216334773
+      },
+      "fn": 9848,
+      "fp": 13,
+      "malicious": 13993,
+      "precision": 0.9968734968734969,
+      "recall": 0.2962195383405989,
+      "roc_auc": 0.9520966900781271,
+      "samples": 27973,
+      "threshold": 0.9568013403188643,
+      "tn": 13967,
+      "tp": 4145
+    },
+    "lightgbm": {
+      "accuracy": 0.8555035212526365,
+      "average_precision": 0.9924828548039688,
+      "benign": 13980,
+      "false_positive_rate": 0.0009298998569384836,
+      "false_positive_rate_interval": {
+        "lower": 0.0004952224679426976,
+        "method": "Clopper-Pearson 95%; assumes independent benign samples",
+        "upper": 0.0015896321216334773
+      },
+      "fn": 4029,
+      "fp": 13,
+      "malicious": 13993,
+      "precision": 0.9986970031071465,
+      "recall": 0.7120703208747231,
+      "roc_auc": 0.9917889202111785,
+      "samples": 27973,
+      "threshold": 0.9861611149802061,
+      "tn": 13967,
+      "tp": 9964
+    }
+  },
+  "validation_fpr_resolution": 7.15307582260372e-05,
+  "warnings": []
+}

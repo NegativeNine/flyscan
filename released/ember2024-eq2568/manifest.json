@@ -1,0 +1,274 @@
+{
+  "algorithm": "static-drive-leaky-tanh-mean-final-sgd-logistic.ram.v2",
+  "brain_full_id": null,
+  "brain_id": "5bfece9badfd296ca2775d609de309f0c34773be7da3fec0642fa59c209676b4",
+  "dataset": "EMBER2024",
+  "dependencies": {
+    "numba": "0.65.1",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1",
+    "threadpoolctl": "3.7.0"
+  },
+  "encoder_id": "flysec.ember2024-v3.json-vectorizer.v1",
+  "execution": {
+    "disk_spill": false,
+    "kernel": "numba",
+    "kernel_precision": "float64, no fastmath; float32 readout boundary",
+    "native_threads": 8,
+    "neural_batch_size": 64,
+    "neural_boundary_dtype": "float32",
+    "neural_cache_inplace": true,
+    "normalized_dtype": "float64",
+    "normalized_inputs_cached": true,
+    "normalized_neural_features_cached": true,
+    "scheduler": "contiguous worker shards",
+    "storage": "RAM only",
+    "workers": 8
+  },
+  "feature_dimension": 2568,
+  "feature_version": 3,
+  "files": {
+    "brain/manifest.json": "747cda81fed113059a5a52a8582fe82a57f69dfbcd7146a5eb3caa4fd66b71d8",
+    "dataset-manifest.json": "ef96032a539e87ce64360508b746ebcc12e08d67f5b6ad4ac9d2ab33fcf4707c",
+    "metrics.json": "c1de788cea50cb9fca58405519dbc06d428bc9296be53b295734f38df985b3a0",
+    "splits.csv": "6ed0aebc1cbdcd6dcdfbcd05f2922d157e11ce54e1871f648bc4ab6294822be1",
+    "weights.npz": "68b0d9982010d90236b940001a9cd0c270dcbe2ac5da14f01fabc404c5b4cd42"
+  },
+  "format": "flysec.ember2024-v3.model.v2",
+  "implementation_id": "10ab832ab98591a4626fea7aa2a44787595a08677398dab9be63a175ceb71cc5",
+  "input_projection": "each of 2568 columns -> four driven neurons; 25% of neurons (minimum 8); no event input map used",
+  "lightgbm": false,
+  "model_id": "51c2f8dd0e82b23396c8d6816625695f38adc3e681fd9dd50638e3e6451eb11b",
+  "normalization": "training-only signed log1p, mean/std, clipped at +/-8; signed hash features retained",
+  "operating_point_source": "validation only",
+  "operating_points": {
+    "0.0001": {
+      "baseline": 0.9660436164148356,
+      "fly": 0.9812554292348495
+    },
+    "0.001": {
+      "baseline": 0.8923389206973563,
+      "fly": 0.9475508518102389
+    },
+    "0.01": {
+      "baseline": 0.7290085395826363,
+      "fly": 0.8304926831148859
+    }
+  },
+  "python": "3.11.9",
+  "score_semantics": "uncalibrated static-malware ranking score; not a ransomware or behavior probability",
+  "seed": 42,
+  "state_policy": "zero reset per independent file; static input held constant during relaxation",
+  "steps": 8,
+  "synthetic_brain": false,
+  "thresholds": {
+    "baseline": 0.8923389206973563,
+    "fly": 0.9475508518102389
+  },
+  "training": {
+    "alpha": 0.001,
+    "batch_size": 2048,
+    "class_weights": "inverse training class frequency",
+    "dataset_sampling": {
+      "challenge_fraction": 1.0,
+      "fraction": 0.3,
+      "method": "sha256(seed_le32 + binary_sha256), first 64 bits; label-independent",
+      "seed": 42,
+      "test_fraction": 0.7
+    },
+    "epochs": 32,
+    "full_brain": null,
+    "lightgbm_hyperparameters": null,
+    "selection": {
+      "epochs": [
+        {
+          "baseline_validation_average_precision": 0.9770000083494144,
+          "epoch": 1,
+          "fly_validation_average_precision": 0.9519150453147953
+        },
+        {
+          "baseline_validation_average_precision": 0.9784269681712117,
+          "epoch": 2,
+          "fly_validation_average_precision": 0.9583342419040473
+        },
+        {
+          "baseline_validation_average_precision": 0.9791463495249577,
+          "epoch": 3,
+          "fly_validation_average_precision": 0.9591441571235683
+        },
+        {
+          "baseline_validation_average_precision": 0.9795760002597798,
+          "epoch": 4,
+          "fly_validation_average_precision": 0.9595241522062304
+        },
+        {
+          "baseline_validation_average_precision": 0.9798627075446865,
+          "epoch": 5,
+          "fly_validation_average_precision": 0.9597987281640721
+        },
+        {
+          "baseline_validation_average_precision": 0.9800614065576045,
+          "epoch": 6,
+          "fly_validation_average_precision": 0.9600209619945999
+        },
+        {
+          "baseline_validation_average_precision": 0.9802059182294898,
+          "epoch": 7,
+          "fly_validation_average_precision": 0.9602070005696858
+        },
+        {
+          "baseline_validation_average_precision": 0.9803141082335962,
+          "epoch": 8,
+          "fly_validation_average_precision": 0.9603591682451886
+        },
+        {
+          "baseline_validation_average_precision": 0.9803975904738985,
+          "epoch": 9,
+          "fly_validation_average_precision": 0.960492857803978
+        },
+        {
+          "baseline_validation_average_precision": 0.9804646644805068,
+          "epoch": 10,
+          "fly_validation_average_precision": 0.9606082725135652
+        },
+        {
+          "baseline_validation_average_precision": 0.9805193234121146,
+          "epoch": 11,
+          "fly_validation_average_precision": 0.960707386884555
+        },
+        {
+          "baseline_validation_average_precision": 0.9805626941719068,
+          "epoch": 12,
+          "fly_validation_average_precision": 0.9607966865044846
+        },
+        {
+          "baseline_validation_average_precision": 0.9805984098637158,
+          "epoch": 13,
+          "fly_validation_average_precision": 0.9608741534386049
+        },
+        {
+          "baseline_validation_average_precision": 0.9806276842072355,
+          "epoch": 14,
+          "fly_validation_average_precision": 0.9609398999169309
+        },
+        {
+          "baseline_validation_average_precision": 0.9806540108178964,
+          "epoch": 15,
+          "fly_validation_average_precision": 0.9610008073590429
+        },
+        {
+          "baseline_validation_average_precision": 0.9806754869197174,
+          "epoch": 16,
+          "fly_validation_average_precision": 0.9610551862942848
+        },
+        {
+          "baseline_validation_average_precision": 0.980695180019263,
+          "epoch": 17,
+          "fly_validation_average_precision": 0.9611033294958589
+        },
+        {
+          "baseline_validation_average_precision": 0.9807119806271053,
+          "epoch": 18,
+          "fly_validation_average_precision": 0.9611477176798349
+        },
+        {
+          "baseline_validation_average_precision": 0.9807252527931934,
+          "epoch": 19,
+          "fly_validation_average_precision": 0.9611847066859514
+        },
+        {
+          "baseline_validation_average_precision": 0.9807379048014621,
+          "epoch": 20,
+          "fly_validation_average_precision": 0.9612209530240153
+        },
+        {
+          "baseline_validation_average_precision": 0.9807490861390704,
+          "epoch": 21,
+          "fly_validation_average_precision": 0.9612518606844092
+        },
+        {
+          "baseline_validation_average_precision": 0.9807589763836777,
+          "epoch": 22,
+          "fly_validation_average_precision": 0.9612815521552935
+        },
+        {
+          "baseline_validation_average_precision": 0.9807681078823304,
+          "epoch": 23,
+          "fly_validation_average_precision": 0.9613081286828407
+        },
+        {
+          "baseline_validation_average_precision": 0.9807753978904294,
+          "epoch": 24,
+          "fly_validation_average_precision": 0.9613319918040012
+        },
+        {
+          "baseline_validation_average_precision": 0.9807831531768011,
+          "epoch": 25,
+          "fly_validation_average_precision": 0.9613540524223255
+        },
+        {
+          "baseline_validation_average_precision": 0.9807882856472517,
+          "epoch": 26,
+          "fly_validation_average_precision": 0.9613731192478008
+        },
+        {
+          "baseline_validation_average_precision": 0.9807949797352669,
+          "epoch": 27,
+          "fly_validation_average_precision": 0.961392825560369
+        },
+        {
+          "baseline_validation_average_precision": 0.9807996331513015,
+          "epoch": 28,
+          "fly_validation_average_precision": 0.9614092199856418
+        },
+        {
+          "baseline_validation_average_precision": 0.980804500589266,
+          "epoch": 29,
+          "fly_validation_average_precision": 0.9614245606450266
+        },
+        {
+          "baseline_validation_average_precision": 0.9808084748778607,
+          "epoch": 30,
+          "fly_validation_average_precision": 0.9614378704639683
+        },
+        {
+          "baseline_validation_average_precision": 0.9808115791459524,
+          "epoch": 31,
+          "fly_validation_average_precision": 0.961451582083205
+        },
+        {
+          "baseline_validation_average_precision": 0.9808145794913425,
+          "epoch": 32,
+          "fly_validation_average_precision": 0.9614638737963797
+        }
+      ],
+      "logit_temperature": {
+        "baseline": 2.1309426349733456,
+        "fly": 2.1947592315786957
+      },
+      "method": "same minibatch order and epoch budget; best validation AP selected separately; validation temperature baked into coefficients",
+      "selected_epoch": {
+        "baseline": 32,
+        "fly": 32
+      }
+    },
+    "target_fpr": 0.001,
+    "validation": {
+      "cutoff_inclusive": "2024-07-07",
+      "metadata_is_not_input": true,
+      "method": "latest whole collection weeks from official training files; no week spans both partitions",
+      "requested_cutoff": null,
+      "requested_validation_fraction": 0.2,
+      "test_policy": "official test and challenge never used for fitting, epoch selection, or thresholds",
+      "train_samples": 621213,
+      "validation_samples": 167068
+    }
+  },
+  "training_data_kind": "ember2024",
+  "training_dataset_id": "4ec4b1e1f8ff7f0453783d4346499bf0e2777bf634ab55411323b6c929d611bc",
+  "version": "0.5.0",
+  "warnings": [
+    "No tree baseline was run. Direct logistic comparison alone does not establish practical or biological superiority."
+  ]
+}

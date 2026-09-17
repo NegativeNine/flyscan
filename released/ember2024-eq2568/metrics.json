@@ -1,0 +1,252 @@
+{
+  "dataset": "EMBER2024 feature version 3",
+  "execution_memory": {
+    "already_resident_bytes": 14840173894,
+    "disk_cache": "<local-path>",
+    "effective_budget_bytes": 29710239865,
+    "estimated_peak_bytes": 19704559933,
+    "limitations": "preflight estimate, not a reservation; OS and native-library allocation can vary",
+    "memory": {
+      "available_bytes": 18587582464,
+      "cgroup_limited": false,
+      "swap_disabled_by_application": false,
+      "swap_total_bytes": 104001257472,
+      "total_bytes": 66158669824
+    },
+    "native_threads": 8,
+    "plan": {
+      "components_bytes": {
+        "fixed_overhead_reserve": 268435456,
+        "labels_indices_scores_and_shuffle": 100899968,
+        "normalized_inputs_float64": 0,
+        "parallel_batch_workspace": 1420001280,
+        "parallel_head_workspace": 504889344,
+        "source_numeric_arrays_and_metadata": 14840173894,
+        "standardized_neural_features_float64": 0
+      },
+      "estimated_peak_bytes": 19704559933,
+      "feature_dimension": 2568,
+      "neural_batch_size": 64,
+      "neurons": 2568,
+      "note": "conservative allocation estimate, not measured peak RSS; LightGBM native memory is approximate",
+      "rows": 788281,
+      "safety_factor": 1.15,
+      "stream_neural": false
+    },
+    "requested_budget_gib": 40.0,
+    "stage": "training disk cache",
+    "storage": "anonymous RAM; no disk-backed working arrays",
+    "workers": 8
+  },
+  "holdouts_evaluated": false,
+  "limits": [
+    "Exact SHA deduplication, not family-held-out evaluation",
+    "Historical benchmark, not current-production efficacy",
+    "No benefit unique to biological topology established without matched topology controls"
+  ],
+  "operating_points": {
+    "0.0001": {
+      "baseline": {
+        "accuracy": 0.6599049488830895,
+        "average_precision": 0.9808145794913425,
+        "benign": 83809,
+        "false_positive_rate": 9.545514204918326e-05,
+        "false_positive_rate_interval": {
+          "lower": 4.121162702954033e-05,
+          "method": "Clopper-Pearson 95%; assumes independent benign samples",
+          "upper": 0.0001880759722501763
+        },
+        "fn": 56811,
+        "fp": 8,
+        "malicious": 83259,
+        "precision": 0.9996976111279104,
+        "recall": 0.3176593521421108,
+        "roc_auc": 0.978978650476348,
+        "samples": 167068,
+        "threshold": 0.9660436164148356,
+        "tn": 83801,
+        "tp": 26448
+      },
+      "fly": {
+        "accuracy": 0.6078542868771997,
+        "average_precision": 0.9614638737963797,
+        "benign": 83809,
+        "false_positive_rate": 9.545514204918326e-05,
+        "false_positive_rate_interval": {
+          "lower": 4.121162702954033e-05,
+          "method": "Clopper-Pearson 95%; assumes independent benign samples",
+          "upper": 0.0001880759722501763
+        },
+        "fn": 65507,
+        "fp": 8,
+        "malicious": 83259,
+        "precision": 0.9995495495495496,
+        "recall": 0.21321418705485293,
+        "roc_auc": 0.9575072109664204,
+        "samples": 167068,
+        "threshold": 0.9812554292348495,
+        "tn": 83801,
+        "tp": 17752
+      }
+    },
+    "0.001": {
+      "baseline": {
+        "accuracy": 0.7776115114803553,
+        "average_precision": 0.9808145794913425,
+        "benign": 83809,
+        "false_positive_rate": 0.0009903470987602764,
+        "false_positive_rate_interval": {
+          "lower": 0.0007888807423472244,
+          "method": "Clopper-Pearson 95%; assumes independent benign samples",
+          "upper": 0.0012275385210948305
+        },
+        "fn": 37071,
+        "fp": 83,
+        "malicious": 83259,
+        "precision": 0.9982062198785416,
+        "recall": 0.5547508377472705,
+        "roc_auc": 0.978978650476348,
+        "samples": 167068,
+        "threshold": 0.8923389206973563,
+        "tn": 83726,
+        "tp": 46188
+      },
+      "fly": {
+        "accuracy": 0.7025103550650035,
+        "average_precision": 0.9614638737963797,
+        "benign": 83809,
+        "false_positive_rate": 0.0009903470987602764,
+        "false_positive_rate_interval": {
+          "lower": 0.0007888807423472244,
+          "method": "Clopper-Pearson 95%; assumes independent benign samples",
+          "upper": 0.0012275385210948305
+        },
+        "fn": 49618,
+        "fp": 83,
+        "malicious": 83259,
+        "precision": 0.9975388447396513,
+        "recall": 0.40405241475396053,
+        "roc_auc": 0.9575072109664204,
+        "samples": 167068,
+        "threshold": 0.9475508518102389,
+        "tn": 83726,
+        "tp": 33641
+      }
+    },
+    "0.01": {
+      "baseline": {
+        "accuracy": 0.8696159647568654,
+        "average_precision": 0.9808145794913425,
+        "benign": 83809,
+        "false_positive_rate": 0.009998926129651947,
+        "false_positive_rate_interval": {
+          "lower": 0.009336370660019121,
+          "method": "Clopper-Pearson 95%; assumes independent benign samples",
+          "upper": 0.010695720792965777
+        },
+        "fn": 20945,
+        "fp": 838,
+        "malicious": 83259,
+        "precision": 0.9867304281732961,
+        "recall": 0.7484356045592668,
+        "roc_auc": 0.978978650476348,
+        "samples": 167068,
+        "threshold": 0.7290085395826363,
+        "tn": 82971,
+        "tp": 62314
+      },
+      "fly": {
+        "accuracy": 0.8053666770416836,
+        "average_precision": 0.9614638737963797,
+        "benign": 83809,
+        "false_positive_rate": 0.009998926129651947,
+        "false_positive_rate_interval": {
+          "lower": 0.009336370660019121,
+          "method": "Clopper-Pearson 95%; assumes independent benign samples",
+          "upper": 0.010695720792965777
+        },
+        "fn": 31679,
+        "fp": 838,
+        "malicious": 83259,
+        "precision": 0.9840131252623144,
+        "recall": 0.6195126052438775,
+        "roc_auc": 0.9575072109664204,
+        "samples": 167068,
+        "threshold": 0.8304926831148859,
+        "tn": 82971,
+        "tp": 51580
+      }
+    }
+  },
+  "peak_process_rss_bytes": null,
+  "phase_seconds": {
+    "input_normalization_seconds": 35.48338549991604,
+    "load_seconds": 0.024791000061668456,
+    "neural_normalization_seconds": 54.48656710004434,
+    "readout_training_seconds": 1260.4356944001047,
+    "reservoir_seconds": 174.82069970003795
+  },
+  "split": {
+    "cutoff_inclusive": "2024-07-07",
+    "metadata_is_not_input": true,
+    "method": "latest whole collection weeks from official training files; no week spans both partitions",
+    "requested_cutoff": null,
+    "requested_validation_fraction": 0.2,
+    "test_policy": "official test and challenge never used for fitting, epoch selection, or thresholds",
+    "train_samples": 621213,
+    "validation_samples": 167068
+  },
+  "synthetic_brain": false,
+  "task": "static-file malicious/benign classification",
+  "total_seconds": 1526.4418705999851,
+  "training_data_kind": "ember2024",
+  "training_dataset_id": "4ec4b1e1f8ff7f0453783d4346499bf0e2777bf634ab55411323b6c929d611bc",
+  "validation": {
+    "baseline": {
+      "accuracy": 0.7776115114803553,
+      "average_precision": 0.9808145794913425,
+      "benign": 83809,
+      "false_positive_rate": 0.0009903470987602764,
+      "false_positive_rate_interval": {
+        "lower": 0.0007888807423472244,
+        "method": "Clopper-Pearson 95%; assumes independent benign samples",
+        "upper": 0.0012275385210948305
+      },
+      "fn": 37071,
+      "fp": 83,
+      "malicious": 83259,
+      "precision": 0.9982062198785416,
+      "recall": 0.5547508377472705,
+      "roc_auc": 0.978978650476348,
+      "samples": 167068,
+      "threshold": 0.8923389206973563,
+      "tn": 83726,
+      "tp": 46188
+    },
+    "fly": {
+      "accuracy": 0.7025103550650035,
+      "average_precision": 0.9614638737963797,
+      "benign": 83809,
+      "false_positive_rate": 0.0009903470987602764,
+      "false_positive_rate_interval": {
+        "lower": 0.0007888807423472244,
+        "method": "Clopper-Pearson 95%; assumes independent benign samples",
+        "upper": 0.0012275385210948305
+      },
+      "fn": 49618,
+      "fp": 83,
+      "malicious": 83259,
+      "precision": 0.9975388447396513,
+      "recall": 0.40405241475396053,
+      "roc_auc": 0.9575072109664204,
+      "samples": 167068,
+      "threshold": 0.9475508518102389,
+      "tn": 83726,
+      "tp": 33641
+    }
+  },
+  "validation_fpr_resolution": 1.1931892756147908e-05,
+  "warnings": [
+    "No tree baseline was run. Direct logistic comparison alone does not establish practical or biological superiority."
+  ]
+}

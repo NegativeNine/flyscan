@@ -1,0 +1,904 @@
+{
+  "challenge_present": true,
+  "dataset": "EMBER2024",
+  "dataset_id": "4ec4b1e1f8ff7f0453783d4346499bf0e2777bf634ab55411323b6c929d611bc",
+  "feature_version": 3,
+  "model_id": "51c2f8dd0e82b23396c8d6816625695f38adc3e681fd9dd50638e3e6451eb11b",
+  "partitions": {
+    "challenge": {
+      "by_file_type": {
+        "APK": {
+          "baseline": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 256,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 256,
+            "precision": null,
+            "recall": 0.0,
+            "roc_auc": null,
+            "samples": 256,
+            "threshold": 0.8923389206973563,
+            "tn": 0,
+            "tp": 0
+          },
+          "fly": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 256,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 256,
+            "precision": null,
+            "recall": 0.0,
+            "roc_auc": null,
+            "samples": 256,
+            "threshold": 0.9475508518102389,
+            "tn": 0,
+            "tp": 0
+          }
+        },
+        "Dot_Net": {
+          "baseline": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.0048250904704463205,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 825,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 829,
+            "precision": null,
+            "recall": 0.0048250904704463205,
+            "roc_auc": null,
+            "samples": 829,
+            "threshold": 0.8923389206973563,
+            "tn": 0,
+            "tp": 4
+          },
+          "fly": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 829,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 829,
+            "precision": null,
+            "recall": 0.0,
+            "roc_auc": null,
+            "samples": 829,
+            "threshold": 0.9475508518102389,
+            "tn": 0,
+            "tp": 0
+          }
+        },
+        "ELF": {
+          "baseline": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.0025906735751295338,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 385,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 386,
+            "precision": null,
+            "recall": 0.0025906735751295338,
+            "roc_auc": null,
+            "samples": 386,
+            "threshold": 0.8923389206973563,
+            "tn": 0,
+            "tp": 1
+          },
+          "fly": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 386,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 386,
+            "precision": null,
+            "recall": 0.0,
+            "roc_auc": null,
+            "samples": 386,
+            "threshold": 0.9475508518102389,
+            "tn": 0,
+            "tp": 0
+          }
+        },
+        "PDF": {
+          "baseline": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 805,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 805,
+            "precision": null,
+            "recall": 0.0,
+            "roc_auc": null,
+            "samples": 805,
+            "threshold": 0.8923389206973563,
+            "tn": 0,
+            "tp": 0
+          },
+          "fly": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.0,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 805,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 805,
+            "precision": null,
+            "recall": 0.0,
+            "roc_auc": null,
+            "samples": 805,
+            "threshold": 0.9475508518102389,
+            "tn": 0,
+            "tp": 0
+          }
+        },
+        "Win32": {
+          "baseline": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.11255813953488372,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 2862,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 3225,
+            "precision": null,
+            "recall": 0.11255813953488372,
+            "roc_auc": null,
+            "samples": 3225,
+            "threshold": 0.8923389206973563,
+            "tn": 0,
+            "tp": 363
+          },
+          "fly": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.00992248062015504,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 3193,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 3225,
+            "precision": null,
+            "recall": 0.00992248062015504,
+            "roc_auc": null,
+            "samples": 3225,
+            "threshold": 0.9475508518102389,
+            "tn": 0,
+            "tp": 32
+          }
+        },
+        "Win64": {
+          "baseline": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.04914004914004914,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 774,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 814,
+            "precision": null,
+            "recall": 0.04914004914004914,
+            "roc_auc": null,
+            "samples": 814,
+            "threshold": 0.8923389206973563,
+            "tn": 0,
+            "tp": 40
+          },
+          "fly": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.013513513513513514,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 803,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 814,
+            "precision": null,
+            "recall": 0.013513513513513514,
+            "roc_auc": null,
+            "samples": 814,
+            "threshold": 0.9475508518102389,
+            "tn": 0,
+            "tp": 11
+          }
+        }
+      },
+      "metrics": {
+        "baseline": {
+          "accuracy": null,
+          "average_precision": null,
+          "benign": 0,
+          "detection_rate": 0.06460807600950119,
+          "false_positive_rate": null,
+          "false_positive_rate_interval": null,
+          "fn": 5907,
+          "fp": 0,
+          "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+          "malicious": 6315,
+          "precision": null,
+          "recall": 0.06460807600950119,
+          "roc_auc": null,
+          "samples": 6315,
+          "threshold": 0.8923389206973563,
+          "tn": 0,
+          "tp": 408
+        },
+        "fly": {
+          "accuracy": null,
+          "average_precision": null,
+          "benign": 0,
+          "detection_rate": 0.006809184481393508,
+          "false_positive_rate": null,
+          "false_positive_rate_interval": null,
+          "fn": 6272,
+          "fp": 0,
+          "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+          "malicious": 6315,
+          "precision": null,
+          "recall": 0.006809184481393508,
+          "roc_auc": null,
+          "samples": 6315,
+          "threshold": 0.9475508518102389,
+          "tn": 0,
+          "tp": 43
+        }
+      },
+      "operating_point_note": "thresholds selected using validation FPR budgets; achieved test FPR can differ",
+      "operating_points": {
+        "0.0001": {
+          "baseline": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.013776722090261283,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 6228,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 6315,
+            "precision": null,
+            "recall": 0.013776722090261283,
+            "roc_auc": null,
+            "samples": 6315,
+            "threshold": 0.9660436164148356,
+            "tn": 0,
+            "tp": 87
+          },
+          "fly": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.0011084718923198734,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 6308,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 6315,
+            "precision": null,
+            "recall": 0.0011084718923198734,
+            "roc_auc": null,
+            "samples": 6315,
+            "threshold": 0.9812554292348495,
+            "tn": 0,
+            "tp": 7
+          }
+        },
+        "0.001": {
+          "baseline": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.06460807600950119,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 5907,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 6315,
+            "precision": null,
+            "recall": 0.06460807600950119,
+            "roc_auc": null,
+            "samples": 6315,
+            "threshold": 0.8923389206973563,
+            "tn": 0,
+            "tp": 408
+          },
+          "fly": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.006809184481393508,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 6272,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 6315,
+            "precision": null,
+            "recall": 0.006809184481393508,
+            "roc_auc": null,
+            "samples": 6315,
+            "threshold": 0.9475508518102389,
+            "tn": 0,
+            "tp": 43
+          }
+        },
+        "0.01": {
+          "baseline": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.17719714964370548,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 5196,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 6315,
+            "precision": null,
+            "recall": 0.17719714964370548,
+            "roc_auc": null,
+            "samples": 6315,
+            "threshold": 0.7290085395826363,
+            "tn": 0,
+            "tp": 1119
+          },
+          "fly": {
+            "accuracy": null,
+            "average_precision": null,
+            "benign": 0,
+            "detection_rate": 0.05716547901821061,
+            "false_positive_rate": null,
+            "false_positive_rate_interval": null,
+            "fn": 5954,
+            "fp": 0,
+            "interpretation": "malicious-only challenge; no negatives available to estimate false-positive performance",
+            "malicious": 6315,
+            "precision": null,
+            "recall": 0.05716547901821061,
+            "roc_auc": null,
+            "samples": 6315,
+            "threshold": 0.8304926831148859,
+            "tn": 0,
+            "tp": 361
+          }
+        }
+      },
+      "positive_only": true,
+      "source_samples": {
+        "benign": 0,
+        "excluded_by_sampling": 0,
+        "excluded_unlabeled": 0,
+        "file_types": {
+          "APK": 256,
+          "Dot_Net": 829,
+          "ELF": 386,
+          "PDF": 805,
+          "Win32": 3225,
+          "Win64": 814
+        },
+        "first_submission_max": 1733959671,
+        "first_submission_min": 1695514055,
+        "malicious": 6315,
+        "samples": 6315,
+        "source_rows": 6315
+      }
+    },
+    "test": {
+      "by_file_type": {
+        "APK": {
+          "baseline": {
+            "accuracy": 0.5015496483490285,
+            "average_precision": 0.8009104623236265,
+            "benign": 16824,
+            "false_positive_rate": 0.0005349500713266762,
+            "false_positive_rate_interval": {
+              "lower": 0.0002446414833409977,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.0010152578779532174
+            },
+            "fn": 16717,
+            "fp": 9,
+            "malicious": 16732,
+            "precision": 0.625,
+            "recall": 0.0008964857757590247,
+            "roc_auc": 0.8247790949065966,
+            "samples": 33556,
+            "threshold": 0.8923389206973563,
+            "tn": 16815,
+            "tp": 15
+          },
+          "fly": {
+            "accuracy": 0.5013708427702944,
+            "average_precision": 0.7417592554913555,
+            "benign": 16824,
+            "false_positive_rate": 0.0,
+            "false_positive_rate_interval": {
+              "lower": 0.0,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.00021923888887424205
+            },
+            "fn": 16732,
+            "fp": 0,
+            "malicious": 16732,
+            "precision": null,
+            "recall": 0.0,
+            "roc_auc": 0.7708232302839346,
+            "samples": 33556,
+            "threshold": 0.9475508518102389,
+            "tn": 16824,
+            "tp": 0
+          }
+        },
+        "Dot_Net": {
+          "baseline": {
+            "accuracy": 0.751791282820348,
+            "average_precision": 0.984640487630913,
+            "benign": 20941,
+            "false_positive_rate": 0.0014325963421040065,
+            "false_positive_rate_interval": {
+              "lower": 0.0009667689857335906,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.0020444939294109476
+            },
+            "fn": 10397,
+            "fp": 30,
+            "malicious": 21068,
+            "precision": 0.9971965236893748,
+            "recall": 0.5065027529903171,
+            "roc_auc": 0.9848014298256222,
+            "samples": 42009,
+            "threshold": 0.8923389206973563,
+            "tn": 20911,
+            "tp": 10671
+          },
+          "fly": {
+            "accuracy": 0.5846604299078769,
+            "average_precision": 0.9721055372187788,
+            "benign": 20941,
+            "false_positive_rate": 0.00023876605701733441,
+            "false_positive_rate_interval": {
+              "lower": 7.753108833642398e-05,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.0005571116173196071
+            },
+            "fn": 17443,
+            "fp": 5,
+            "malicious": 21068,
+            "precision": 0.9986225895316805,
+            "recall": 0.17206189481678374,
+            "roc_auc": 0.9724933818464376,
+            "samples": 42009,
+            "threshold": 0.9475508518102389,
+            "tn": 20936,
+            "tp": 3625
+          }
+        },
+        "ELF": {
+          "baseline": {
+            "accuracy": 0.5138029509757258,
+            "average_precision": 0.9227711382498764,
+            "benign": 2078,
+            "false_positive_rate": 0.00048123195380173246,
+            "false_positive_rate_interval": {
+              "lower": 1.2183663980820058e-05,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.002678305287766134
+            },
+            "fn": 2042,
+            "fp": 1,
+            "malicious": 2124,
+            "precision": 0.9879518072289156,
+            "recall": 0.038606403013182675,
+            "roc_auc": 0.926457154043164,
+            "samples": 4202,
+            "threshold": 0.8923389206973563,
+            "tn": 2077,
+            "tp": 82
+          },
+          "fly": {
+            "accuracy": 0.49476439790575916,
+            "average_precision": 0.7300037787585724,
+            "benign": 2078,
+            "false_positive_rate": 0.0,
+            "false_positive_rate_interval": {
+              "lower": 0.0,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.001773631919658813
+            },
+            "fn": 2123,
+            "fp": 0,
+            "malicious": 2124,
+            "precision": 1.0,
+            "recall": 0.00047080979284369113,
+            "roc_auc": 0.7555439099235286,
+            "samples": 4202,
+            "threshold": 0.9475508518102389,
+            "tn": 2078,
+            "tp": 1
+          }
+        },
+        "PDF": {
+          "baseline": {
+            "accuracy": 0.5198612108159847,
+            "average_precision": 0.9693515166291544,
+            "benign": 4177,
+            "false_positive_rate": 0.00023940627244433804,
+            "false_positive_rate_interval": {
+              "lower": 6.061223666689944e-06,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.0013331566485018352
+            },
+            "fn": 4012,
+            "fp": 1,
+            "malicious": 4181,
+            "precision": 0.9941176470588236,
+            "recall": 0.0404209519253767,
+            "roc_auc": 0.9650816131459181,
+            "samples": 8358,
+            "threshold": 0.8923389206973563,
+            "tn": 4176,
+            "tp": 169
+          },
+          "fly": {
+            "accuracy": 0.49988035415171095,
+            "average_precision": 0.946936024195027,
+            "benign": 4177,
+            "false_positive_rate": 0.0,
+            "false_positive_rate_interval": {
+              "lower": 0.0,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.0008827510254731258
+            },
+            "fn": 4180,
+            "fp": 0,
+            "malicious": 4181,
+            "precision": 1.0,
+            "recall": 0.00023917723032767282,
+            "roc_auc": 0.9430867559430847,
+            "samples": 8358,
+            "threshold": 0.9475508518102389,
+            "tn": 4177,
+            "tp": 1
+          }
+        },
+        "Win32": {
+          "baseline": {
+            "accuracy": 0.8117527074164759,
+            "average_precision": 0.9885849078369439,
+            "benign": 125844,
+            "false_positive_rate": 0.0004847271224690887,
+            "false_positive_rate_interval": {
+              "lower": 0.00037079749543316066,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.0006226093244781208
+            },
+            "fn": 47376,
+            "fp": 61,
+            "malicious": 126149,
+            "precision": 0.9992262221883959,
+            "recall": 0.6244441097432402,
+            "roc_auc": 0.9869452972605615,
+            "samples": 251993,
+            "threshold": 0.8923389206973563,
+            "tn": 125783,
+            "tp": 78773
+          },
+          "fly": {
+            "accuracy": 0.7250995067323298,
+            "average_precision": 0.9737249343082339,
+            "benign": 125844,
+            "false_positive_rate": 0.0008423127046184165,
+            "false_positive_rate_interval": {
+              "lower": 0.0006896665507880228,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.0010186630647007191
+            },
+            "fn": 69167,
+            "fp": 106,
+            "malicious": 126149,
+            "precision": 0.9981432174887892,
+            "recall": 0.4517039374073516,
+            "roc_auc": 0.9701170082893078,
+            "samples": 251993,
+            "threshold": 0.9475508518102389,
+            "tn": 125738,
+            "tp": 56982
+          }
+        },
+        "Win64": {
+          "baseline": {
+            "accuracy": 0.8387019747367416,
+            "average_precision": 0.9911716292488975,
+            "benign": 41842,
+            "false_positive_rate": 0.0016968596147411692,
+            "false_positive_rate_interval": {
+              "lower": 0.0013254919606402898,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.0021398827680600627
+            },
+            "fn": 13439,
+            "fp": 71,
+            "malicious": 41916,
+            "precision": 0.9975129606277148,
+            "recall": 0.6793825746731559,
+            "roc_auc": 0.9899291910188733,
+            "samples": 83758,
+            "threshold": 0.8923389206973563,
+            "tn": 41771,
+            "tp": 28477
+          },
+          "fly": {
+            "accuracy": 0.7699085460493326,
+            "average_precision": 0.9808121886708429,
+            "benign": 41842,
+            "false_positive_rate": 0.0012427704220639548,
+            "false_positive_rate_interval": {
+              "lower": 0.0009282953633778615,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.0016294126949122553
+            },
+            "fn": 19220,
+            "fp": 52,
+            "malicious": 41916,
+            "precision": 0.9977140847547037,
+            "recall": 0.5414638801412348,
+            "roc_auc": 0.9777499722336458,
+            "samples": 83758,
+            "threshold": 0.9475508518102389,
+            "tn": 41790,
+            "tp": 22696
+          }
+        }
+      },
+      "metrics": {
+        "baseline": {
+          "accuracy": 0.7778689994243599,
+          "average_precision": 0.9826956961356833,
+          "benign": 211706,
+          "false_positive_rate": 0.0008171709824001209,
+          "false_positive_rate_interval": {
+            "lower": 0.0006999747485852148,
+            "method": "Clopper-Pearson 95%; assumes independent benign samples",
+            "upper": 0.0009483635834249994
+          },
+          "fn": 93983,
+          "fp": 173,
+          "malicious": 212170,
+          "precision": 0.9985383575532274,
+          "recall": 0.5570391667059433,
+          "roc_auc": 0.9807713010838492,
+          "samples": 423876,
+          "threshold": 0.8923389206973563,
+          "tn": 211533,
+          "tp": 118187
+        },
+        "fly": {
+          "accuracy": 0.695599656503317,
+          "average_precision": 0.9653427410246086,
+          "benign": 211706,
+          "false_positive_rate": 0.0007699356654983798,
+          "false_positive_rate_interval": {
+            "lower": 0.0006563092744586154,
+            "method": "Clopper-Pearson 95%; assumes independent benign samples",
+            "upper": 0.0008975701041235093
+          },
+          "fn": 128865,
+          "fp": 163,
+          "malicious": 212170,
+          "precision": 0.9980471557962333,
+          "recall": 0.3926332657774426,
+          "roc_auc": 0.9614451723638489,
+          "samples": 423876,
+          "threshold": 0.9475508518102389,
+          "tn": 211543,
+          "tp": 83305
+        }
+      },
+      "operating_point_note": "thresholds selected using validation FPR budgets; achieved test FPR can differ",
+      "operating_points": {
+        "0.0001": {
+          "baseline": {
+            "accuracy": 0.6793850088233351,
+            "average_precision": 0.9826956961356833,
+            "benign": 211706,
+            "false_positive_rate": 5.19588485919152e-05,
+            "false_positive_rate_interval": {
+              "lower": 2.593794622184476e-05,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 9.296682632951998e-05
+            },
+            "fn": 135890,
+            "fp": 11,
+            "malicious": 212170,
+            "precision": 0.999855815233776,
+            "recall": 0.35952302399019653,
+            "roc_auc": 0.9807713010838492,
+            "samples": 423876,
+            "threshold": 0.9660436164148356,
+            "tn": 211695,
+            "tp": 76280
+          },
+          "fly": {
+            "accuracy": 0.607250705394974,
+            "average_precision": 0.9653427410246086,
+            "benign": 211706,
+            "false_positive_rate": 9.91941654936563e-05,
+            "false_positive_rate_interval": {
+              "lower": 6.140376712127401e-05,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.00015162484357881091
+            },
+            "fn": 166456,
+            "fp": 21,
+            "malicious": 212170,
+            "precision": 0.9995408330600197,
+            "recall": 0.21545930150351134,
+            "roc_auc": 0.9614451723638489,
+            "samples": 423876,
+            "threshold": 0.9812554292348495,
+            "tn": 211685,
+            "tp": 45714
+          }
+        },
+        "0.001": {
+          "baseline": {
+            "accuracy": 0.7778689994243599,
+            "average_precision": 0.9826956961356833,
+            "benign": 211706,
+            "false_positive_rate": 0.0008171709824001209,
+            "false_positive_rate_interval": {
+              "lower": 0.0006999747485852148,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.0009483635834249994
+            },
+            "fn": 93983,
+            "fp": 173,
+            "malicious": 212170,
+            "precision": 0.9985383575532274,
+            "recall": 0.5570391667059433,
+            "roc_auc": 0.9807713010838492,
+            "samples": 423876,
+            "threshold": 0.8923389206973563,
+            "tn": 211533,
+            "tp": 118187
+          },
+          "fly": {
+            "accuracy": 0.695599656503317,
+            "average_precision": 0.9653427410246086,
+            "benign": 211706,
+            "false_positive_rate": 0.0007699356654983798,
+            "false_positive_rate_interval": {
+              "lower": 0.0006563092744586154,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.0008975701041235093
+            },
+            "fn": 128865,
+            "fp": 163,
+            "malicious": 212170,
+            "precision": 0.9980471557962333,
+            "recall": 0.3926332657774426,
+            "roc_auc": 0.9614451723638489,
+            "samples": 423876,
+            "threshold": 0.9475508518102389,
+            "tn": 211543,
+            "tp": 83305
+          }
+        },
+        "0.01": {
+          "baseline": {
+            "accuracy": 0.8725287584104785,
+            "average_precision": 0.9826956961356833,
+            "benign": 211706,
+            "false_positive_rate": 0.00766629193315258,
+            "false_positive_rate_interval": {
+              "lower": 0.007299145594280966,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.00804701307994274
+            },
+            "fn": 52409,
+            "fp": 1623,
+            "malicious": 212170,
+            "precision": 0.9899432409656471,
+            "recall": 0.7529858132629496,
+            "roc_auc": 0.9807713010838492,
+            "samples": 423876,
+            "threshold": 0.7290085395826363,
+            "tn": 210083,
+            "tp": 159761
+          },
+          "fly": {
+            "accuracy": 0.8017486245977598,
+            "average_precision": 0.9653427410246086,
+            "benign": 211706,
+            "false_positive_rate": 0.007628503679631186,
+            "false_positive_rate_interval": {
+              "lower": 0.007262267656525684,
+              "method": "Clopper-Pearson 95%; assumes independent benign samples",
+              "upper": 0.008008315829355725
+            },
+            "fn": 82419,
+            "fp": 1615,
+            "malicious": 212170,
+            "precision": 0.9877061035579983,
+            "recall": 0.6115426309091766,
+            "roc_auc": 0.9614451723638489,
+            "samples": 423876,
+            "threshold": 0.8304926831148859,
+            "tn": 210091,
+            "tp": 129751
+          }
+        }
+      },
+      "positive_only": false,
+      "source_samples": {
+        "benign": 211706,
+        "excluded_by_sampling": 182053,
+        "excluded_unlabeled": 0,
+        "file_types": {
+          "APK": 33556,
+          "Dot_Net": 42009,
+          "ELF": 4202,
+          "PDF": 8358,
+          "Win32": 251993,
+          "Win64": 83758
+        },
+        "first_submission_max": 1734220777,
+        "first_submission_min": 1726963202,
+        "malicious": 212170,
+        "samples": 423876,
+        "source_rows": 605929
+      }
+    }
+  },
+  "synthetic_brain": false,
+  "thresholds_refitted": false,
+  "training_data_kind": "ember2024"
+}

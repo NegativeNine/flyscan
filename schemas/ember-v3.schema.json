@@ -1,0 +1,272 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FlySec EMBER2024 raw feature-v3 record",
+  "description": "Reference schema, not the complete validator. ember_features.py enforces numeric layout, vocabularies and PE/non-PE boundaries. Metadata labels are optional for scoring; preparation additionally requires label, first_submission_date and file_type.",
+  "type": "object",
+  "required": [
+    "sha256",
+    "general",
+    "histogram",
+    "byteentropy",
+    "strings"
+  ],
+  "properties": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "feature_version": {
+      "const": 3
+    },
+    "file_type": {
+      "enum": [
+        "Win32",
+        "Win64",
+        "Dot_Net",
+        ".NET",
+        "DotNet",
+        "dotnet",
+        "APK",
+        "ELF",
+        "PDF"
+      ]
+    },
+    "label": {
+      "enum": [
+        0,
+        1,
+        -1,
+        null
+      ]
+    },
+    "first_submission_date": {
+      "oneOf": [
+        {
+          "type": "integer",
+          "minimum": 0
+        },
+        {
+          "type": "string"
+        }
+      ]
+    },
+    "general": {
+      "type": "object",
+      "required": [
+        "size",
+        "entropy",
+        "is_pe",
+        "start_bytes"
+      ],
+      "properties": {
+        "size": {
+          "type": "number",
+          "minimum": 0
+        },
+        "entropy": {
+          "type": "number",
+          "minimum": 0
+        },
+        "is_pe": {
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "start_bytes": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 255
+          }
+        }
+      }
+    },
+    "strings": {
+      "type": "object",
+      "required": [
+        "numstrings",
+        "avlength",
+        "printabledist",
+        "printables",
+        "entropy",
+        "string_counts"
+      ],
+      "properties": {
+        "string_counts": {
+          "type": "object",
+          "propertyNames": {
+            "enum": [
+              ".click(",
+              "/EmbeddedFile",
+              "/FlateDecode",
+              "/URI",
+              "/bin/",
+              "/dev/",
+              "/proc/",
+              "/tmp/",
+              "/usr/",
+              "<script",
+              "Invoke-Command",
+              "Invoke-Expression",
+              "Start-process",
+              "base64",
+              "base64string",
+              "btc_wallet",
+              "cache",
+              "certificate",
+              "clipboard",
+              "command",
+              "connect",
+              "cookie",
+              "create",
+              "crypt",
+              "debug",
+              "decode",
+              "delete",
+              "desktop",
+              "directory",
+              "disk",
+              "dos_msg",
+              "download",
+              "email_addr",
+              "encode",
+              "enum",
+              "environment",
+              "exit",
+              "file",
+              "file_path",
+              "ftp",
+              "get",
+              "hidden",
+              "hostname",
+              "html",
+              "http",
+              "http://",
+              "https://",
+              "install",
+              "internet",
+              "ipv4_addr",
+              "ipv6_addr",
+              "javascript",
+              "keyboard",
+              "mac_addr",
+              "memory",
+              "module",
+              "mutex",
+              "onlick",
+              "password",
+              "post",
+              "powershell",
+              "privilege",
+              "process",
+              "registry_key",
+              "remote",
+              "resource",
+              "security",
+              "service",
+              "shell",
+              "snapshot",
+              "system",
+              "thread",
+              "token",
+              "url",
+              "useragent",
+              "wallet",
+              "window"
+            ]
+          },
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "printabledist": {
+          "type": "array",
+          "minItems": 96,
+          "maxItems": 96,
+          "items": {
+            "type": "number",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "histogram": {
+      "type": "array",
+      "minItems": 256,
+      "maxItems": 256,
+      "items": {
+        "type": "number",
+        "minimum": 0
+      }
+    },
+    "byteentropy": {
+      "type": "array",
+      "minItems": 256,
+      "maxItems": 256,
+      "items": {
+        "type": "number",
+        "minimum": 0
+      }
+    },
+    "header": {
+      "type": "object"
+    },
+    "section": {
+      "type": "object"
+    },
+    "imports": {
+      "type": "object"
+    },
+    "exports": {
+      "type": "array"
+    },
+    "datadirectories": {
+      "type": "array"
+    },
+    "richheader": {
+      "type": "array"
+    },
+    "authenticode": {
+      "type": "object"
+    },
+    "pefilewarnings": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "general": {
+            "properties": {
+              "is_pe": {
+                "const": 1
+              }
+            },
+            "required": [
+              "is_pe"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "header",
+          "section",
+          "imports",
+          "exports",
+          "datadirectories",
+          "richheader",
+          "authenticode",
+          "pefilewarnings"
+        ]
+      }
+    }
+  ]
+}

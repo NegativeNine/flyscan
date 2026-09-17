@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+build/
+dist/
+local-data/
+artifacts/
+data/
+smoke-run/
+.coverage
+htmlcov/
+*.zip
+.DS_Store
+Thumbs.db

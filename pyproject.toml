@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flysec"
+version = "0.5.0"
+description = "Local connectome-constrained EMBER2024 malware classification and file-activity research"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT AND Apache-2.0"
+license-files = ["LICENSE", "THIRD_PARTY.md", "licenses/Apache-2.0.txt"]
+authors = [{name = "FlySec contributors"}]
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2", "scikit-learn>=1.4,<2", "threadpoolctl>=3.2,<4"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "pytest-cov>=5,<8"]
+ember = ["lightgbm>=4.3,<5"]
+download = ["huggingface_hub>=0.27,<2"]
+malecns = ["pyarrow>=15,<24"]
+speed = ["numba>=0.61,<0.66"]
+
+[project.scripts]
+flysec = "flysec.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"
+filterwarnings = ["error::RuntimeWarning"]
+
+[tool.setuptools.package-data]
+flysec = ["pefile_warnings.txt"]

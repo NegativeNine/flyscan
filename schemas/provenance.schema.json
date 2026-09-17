@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FlySec edge provenance",
+  "type": "object",
+  "required": ["dataset", "release", "organism", "source_url", "license", "citation", "data_kind", "edge_sha256"],
+  "properties": {
+    "dataset": {"type": "string", "minLength": 1},
+    "release": {"type": "string", "minLength": 1},
+    "organism": {"type": "string", "minLength": 1},
+    "source_url": {"type": "string", "minLength": 1},
+    "license": {"type": "string", "minLength": 1},
+    "citation": {"type": "string", "minLength": 1},
+    "data_kind": {"enum": ["measured_connectome", "synthetic_test_fixture"]},
+    "edge_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  },
+  "additionalProperties": true,
+  "$comment": "Measured sources additionally require an HTTPS source URL and a Drosophila organism declaration. Metadata is not proof of origin."
+}

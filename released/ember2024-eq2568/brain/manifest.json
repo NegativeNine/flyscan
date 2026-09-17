@@ -1,0 +1,84 @@
+{
+  "brain_id": "5bfece9badfd296ca2775d609de309f0c34773be7da3fec0642fa59c209676b4",
+  "dynamics": {
+    "input_gain": 0.5,
+    "input_mapping": "seeded +/- mapping into 25% of neurons (minimum 8); two channels per driven neuron",
+    "input_seed": 42,
+    "leak": 0.5,
+    "model": "leaky-tanh, mean+final readout, zero reset per window",
+    "original_max_absolute_row_sum": 13278.0,
+    "recurrent_gain": 0.9,
+    "sign_mode": "all-positive contact weights; no inferred biology",
+    "weight_scale": 6.778129236330772e-05
+  },
+  "feature_names": [
+    "creates",
+    "writes",
+    "renames",
+    "deletes",
+    "unique_files",
+    "unique_directories",
+    "extension_changing_renames",
+    "events"
+  ],
+  "files": {
+    "graph.npz": "b87ccd71863021cafabfd6fdb252d3a442410e42b78dd342b99bfce775ab89ff",
+    "input.npz": "e9dec5b54cfaf8c9de4d5beccd338cad78e54a6982b0fe05f925945bfd18624d",
+    "neurons.json": "9247ed83f1c77207751ebd46aee157c38bd47a3914c47848063f900e7a2c34f5"
+  },
+  "format": "flysec.brain.v1",
+  "import": {
+    "aggregated_nonzero_edges": 270708,
+    "input_rows": 270708,
+    "input_unique_nodes": 2568
+  },
+  "limitations": [
+    "Reduced graph, not a whole-brain or spiking simulation",
+    "Input signs are engineering choices, not neurotransmitter estimates",
+    "Source metadata is a provenance assertion, not independent biological authentication"
+  ],
+  "matrix_orientation": "row=post_id,column=pre_id",
+  "selection": {
+    "largest_retained_strong_component": 2566,
+    "largest_source_component": 2568,
+    "method": "largest weak component retained in full (requested >= component size)",
+    "requested_neurons": 2568,
+    "retained_edges": 270708,
+    "retained_neurons": 2568,
+    "retained_strong_components": 2,
+    "root_neuron_id": "11722",
+    "seed": 42,
+    "source_weak_components": 1
+  },
+  "source": {
+    "citation": "MaleCNS v1.0: FlyEM (HHMI Janelia), University of Cambridge Department of Zoology, MRC Laboratory of Molecular Biology, and Google Research. CC BY 4.0.",
+    "columns": {
+      "annotation_id": "bodyId",
+      "post": "body_post",
+      "pre": "body_pre",
+      "weight": "weight"
+    },
+    "conversion": {
+      "duplicate_pairs": "summed",
+      "method": "top annotated bodies by total incoming+outgoing contact weight; induced edges",
+      "requested_neurons": 2568,
+      "selected_edges": 270708,
+      "selected_neurons": 2568,
+      "sign_assumption": "unsigned contact weights only",
+      "storage": "RAM snapshots and CSR assembly; no memory mapping",
+      "weight_rows_scanned": 151856684
+    },
+    "data_kind": "measured_connectome",
+    "dataset": "MaleCNS",
+    "edge_sha256": "efece7d8800c6367f241fabbe0a1b38aee535a98b3fde02ee5c1fb057ab8c7c9",
+    "license": "CC-BY-4.0",
+    "notes": "Biased reduced export, not a whole brain. No inference of synaptic signs or cell dynamics. Only label this v1.0 when the supplied files are from the official v1.0 release.",
+    "organism": "Drosophila melanogaster",
+    "original_files_sha256": {
+      "annotations": "2177e246113e4cfbf1e7772ec37c6da1955ff22e8063d0b1f833101f99a9a3b2",
+      "weights": "e35da783d1c686b2b58b3b87cd6a403ae43bfcfba8bff28e08ef752c1a56afc1"
+    },
+    "release": "v1.0",
+    "source_url": "https://male-cns.janelia.org/download/"
+  }
+}

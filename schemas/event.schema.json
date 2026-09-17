@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FlySec normalized file event (reference schema)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["timestamp", "host_id", "process_instance_id", "operation", "path"],
+  "properties": {
+    "timestamp": {"type": "string", "format": "date-time", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d{1,6})?(?:Z|[+-]\\d{2}:\\d{2})$"},
+    "host_id": {"type": "string", "minLength": 1, "maxLength": 512},
+    "process_instance_id": {"type": "string", "minLength": 1, "maxLength": 512},
+    "operation": {"enum": ["create", "write", "rename", "delete"]},
+    "path": {"type": "string", "minLength": 1, "maxLength": 8192},
+    "previous_path": {"type": ["string", "null"], "minLength": 1, "maxLength": 8192},
+    "event_id": {"type": ["string", "null"], "minLength": 1, "maxLength": 512}
+  },
+  "allOf": [{"if": {"properties": {"operation": {"const": "rename"}}},
+              "then": {"required": ["previous_path"], "properties": {"previous_path": {"type": "string"}}},
+              "else": {"properties": {"previous_path": {"type": "null"}}}}],
+  "$comment": "Runtime additionally rejects control characters and whitespace-only text and checks actual timestamp validity."
+}

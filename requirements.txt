@@ -1,0 +1,6 @@
+# Compatible ranges. See requirements-tested.txt for the tested environment.
+numpy>=1.26,<3
+scipy>=1.11,<2
+scikit-learn>=1.4,<2
+
+threadpoolctl>=3.2,<4

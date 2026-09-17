@@ -1,0 +1,11 @@
+{
+  "dataset": "MaleCNS",
+  "release": "v1.0",
+  "organism": "Drosophila melanogaster",
+  "source_url": "https://male-cns.janelia.org/download/",
+  "license": "CC-BY-4.0",
+  "citation": "MaleCNS v1.0: FlyEM (HHMI Janelia), University of Cambridge, MRC Laboratory of Molecular Biology, and Google Research.",
+  "data_kind": "measured_connectome",
+  "edge_sha256": "REPLACE_WITH_ACTUAL_SHA256",
+  "notes": "Template only. Record actual source files, upstream checksums, and all transformations."
+}

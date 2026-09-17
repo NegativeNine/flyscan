@@ -1,0 +1,4 @@
+{"timestamp":"2026-09-15T12:00:01Z","host_id":"example-host","process_instance_id":"boot-42-pid-314-start-120000","operation":"create","path":"C:\\work\\report.txt","event_id":"evt-1"}
+{"timestamp":"2026-09-15T12:00:03Z","host_id":"example-host","process_instance_id":"boot-42-pid-314-start-120000","operation":"write","path":"C:\\work\\report.txt","event_id":"evt-2"}
+{"timestamp":"2026-09-15T12:00:06Z","host_id":"example-host","process_instance_id":"boot-42-pid-314-start-120000","operation":"rename","previous_path":"C:\\work\\report.txt","path":"C:\\work\\report.new","event_id":"evt-3"}
+{"timestamp":"2026-09-15T12:00:11Z","host_id":"example-host","process_instance_id":"boot-42-pid-314-start-120000","operation":"delete","path":"C:\\work\\temporary.tmp","event_id":"evt-4"}

@@ -1,0 +1,18 @@
+flyscan / FlySec
+Copyright (c) 2026 FlySec contributors
+License: MIT (see LICENSE)
+
+This repository is the training code and released weights for the
+flyscan.dev detector. It does not include the website, Worker, or
+Cloudflare deployment.
+
+EMBER2024 feature archives and malware binaries are not redistributed.
+Download feature JSONL from the publisher. See THIRD_PARTY.md.
+
+Released graphs and the portable atlas under released/ are derived from
+MaleCNS v1.0 (CC BY 4.0): FlyEM (HHMI Janelia), the Drosophila
+Connectomics Group (University of Cambridge / MRC LMB), and Google
+Research. https://male-cns.janelia.org/
+
+EMBER2024 feature definitions are adapted under Apache-2.0; see
+licenses/Apache-2.0.txt.

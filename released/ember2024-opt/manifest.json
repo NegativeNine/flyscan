@@ -1,0 +1,282 @@
+{
+  "algorithm": "static-drive-leaky-tanh-mean-final-sgd-logistic.ram.v2",
+  "brain_id": "8ca2e950771ead8a1a42f266d76e85aec1ab484bf53c9f7aaffb5c62cc814cbb",
+  "dataset": "EMBER2024",
+  "dependencies": {
+    "lightgbm": "4.7.0",
+    "numba": "0.65.1",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1",
+    "threadpoolctl": "3.7.0"
+  },
+  "encoder_id": "flysec.ember2024-v3.json-vectorizer.v1",
+  "execution": {
+    "disk_spill": false,
+    "kernel": "numba",
+    "kernel_precision": "float64, no fastmath; float32 readout boundary",
+    "native_threads": 8,
+    "neural_batch_size": 64,
+    "neural_boundary_dtype": "float32",
+    "neural_cache_inplace": true,
+    "normalized_dtype": "float64",
+    "normalized_inputs_cached": true,
+    "normalized_neural_features_cached": true,
+    "scheduler": "contiguous worker shards",
+    "storage": "RAM only",
+    "workers": 8
+  },
+  "feature_dimension": 2568,
+  "feature_version": 3,
+  "files": {
+    "brain/manifest.json": "579a05f61daf1c60e81e1e80b52d75c7d26ece88b2a5be32dd9654206c398005",
+    "dataset-manifest.json": "72c0e4dc8ade03681b313ea3140306f46b69a6833f296a285e8d3ac2097d7e1d",
+    "lightgbm.txt": "b7bc0d80be9c585b8a5f7f19e2c9070defd3be87684141c37e9b7503b2097e9f",
+    "metrics.json": "ed2206cb53139f17b566f51963a2c0a3ff6c9bb38f44dafc7a37eda82c8fdc2e",
+    "splits.csv": "b23667bb4d66b2aaa2a056794607b249d10b06d550869108b5b5425ed7560230",
+    "weights.npz": "93c3e3f0e38e142c2d4d98c2d30fb4ab9d0eb1284616c748b2faadfb60cfedf8"
+  },
+  "format": "flysec.ember2024-v3.model.v2",
+  "implementation_id": "7e0a1954ef9bb63e668cbd41b9d76cc3ea68dda5b18d86bf517ad51ae4b423dc",
+  "input_projection": "each of 2568 columns -> four driven neurons; 25% of neurons (minimum 8); no event input map used",
+  "lightgbm": true,
+  "model_id": "e46dd62bf7f45f610e73b1ea4a5c8280c979cd3290a838be731a4fc770a3d72c",
+  "normalization": "training-only signed log1p, mean/std, clipped at +/-8; signed hash features retained",
+  "operating_point_source": "validation only",
+  "operating_points": {
+    "0.0001": {
+      "baseline": 0.9582521000908926,
+      "fly": 0.9773955458234498,
+      "lightgbm": 0.9954765790117879
+    },
+    "0.001": {
+      "baseline": 0.8739443747212747,
+      "fly": 0.9568013403188643,
+      "lightgbm": 0.9861611149802061
+    },
+    "0.01": {
+      "baseline": 0.7131077144932718,
+      "fly": 0.8355506160942935,
+      "lightgbm": 0.8669012389467797
+    }
+  },
+  "python": "3.11.9",
+  "score_semantics": "uncalibrated static-malware ranking score; not a ransomware or behavior probability",
+  "seed": 42,
+  "state_policy": "zero reset per independent file; static input held constant during relaxation",
+  "steps": 8,
+  "synthetic_brain": false,
+  "thresholds": {
+    "baseline": 0.8739443747212747,
+    "fly": 0.9568013403188643,
+    "lightgbm": 0.9861611149802061
+  },
+  "training": {
+    "alpha": 0.001,
+    "batch_size": 2048,
+    "class_weights": "inverse training class frequency",
+    "dataset_sampling": {
+      "challenge_fraction": 1.0,
+      "fraction": 0.05,
+      "method": "sha256(seed_le32 + binary_sha256), first 64 bits; label-independent",
+      "seed": 42
+    },
+    "epochs": 32,
+    "lightgbm_hyperparameters": {
+      "early_stopping": 50,
+      "learning_rate": 0.05,
+      "min_child_samples": 50,
+      "n_estimators": 800,
+      "num_leaves": 127,
+      "subsample": 0.8
+    },
+    "selection": {
+      "epochs": [
+        {
+          "baseline_validation_average_precision": 0.9628178791975138,
+          "epoch": 1,
+          "fly_validation_average_precision": 0.9099574699380425
+        },
+        {
+          "baseline_validation_average_precision": 0.9718582696707169,
+          "epoch": 2,
+          "fly_validation_average_precision": 0.9294250907149255
+        },
+        {
+          "baseline_validation_average_precision": 0.9738944903546383,
+          "epoch": 3,
+          "fly_validation_average_precision": 0.9399769920930255
+        },
+        {
+          "baseline_validation_average_precision": 0.974758392950879,
+          "epoch": 4,
+          "fly_validation_average_precision": 0.9459145552244047
+        },
+        {
+          "baseline_validation_average_precision": 0.9752479727140673,
+          "epoch": 5,
+          "fly_validation_average_precision": 0.9500700028393255
+        },
+        {
+          "baseline_validation_average_precision": 0.9756674801632057,
+          "epoch": 6,
+          "fly_validation_average_precision": 0.9516588513044635
+        },
+        {
+          "baseline_validation_average_precision": 0.9759555056577909,
+          "epoch": 7,
+          "fly_validation_average_precision": 0.9528036352414697
+        },
+        {
+          "baseline_validation_average_precision": 0.9762006920127998,
+          "epoch": 8,
+          "fly_validation_average_precision": 0.9534468533561558
+        },
+        {
+          "baseline_validation_average_precision": 0.9764040910553149,
+          "epoch": 9,
+          "fly_validation_average_precision": 0.9542413645669457
+        },
+        {
+          "baseline_validation_average_precision": 0.9765784738716143,
+          "epoch": 10,
+          "fly_validation_average_precision": 0.9547427088617503
+        },
+        {
+          "baseline_validation_average_precision": 0.9767369853175275,
+          "epoch": 11,
+          "fly_validation_average_precision": 0.9549256497597421
+        },
+        {
+          "baseline_validation_average_precision": 0.976872780387503,
+          "epoch": 12,
+          "fly_validation_average_precision": 0.9551819202166416
+        },
+        {
+          "baseline_validation_average_precision": 0.9769953391414089,
+          "epoch": 13,
+          "fly_validation_average_precision": 0.9553183410285687
+        },
+        {
+          "baseline_validation_average_precision": 0.9771033144787414,
+          "epoch": 14,
+          "fly_validation_average_precision": 0.9553836478752791
+        },
+        {
+          "baseline_validation_average_precision": 0.9771980328080336,
+          "epoch": 15,
+          "fly_validation_average_precision": 0.95544031497148
+        },
+        {
+          "baseline_validation_average_precision": 0.977290775100133,
+          "epoch": 16,
+          "fly_validation_average_precision": 0.9554928342627288
+        },
+        {
+          "baseline_validation_average_precision": 0.9773722777265242,
+          "epoch": 17,
+          "fly_validation_average_precision": 0.955547520004995
+        },
+        {
+          "baseline_validation_average_precision": 0.9774443858384092,
+          "epoch": 18,
+          "fly_validation_average_precision": 0.9555962626719513
+        },
+        {
+          "baseline_validation_average_precision": 0.977510237278592,
+          "epoch": 19,
+          "fly_validation_average_precision": 0.9556446888945762
+        },
+        {
+          "baseline_validation_average_precision": 0.9775695952135297,
+          "epoch": 20,
+          "fly_validation_average_precision": 0.955692227563344
+        },
+        {
+          "baseline_validation_average_precision": 0.9776282769157123,
+          "epoch": 21,
+          "fly_validation_average_precision": 0.9557357796123543
+        },
+        {
+          "baseline_validation_average_precision": 0.9776783953523375,
+          "epoch": 22,
+          "fly_validation_average_precision": 0.955774964903791
+        },
+        {
+          "baseline_validation_average_precision": 0.9777270142778351,
+          "epoch": 23,
+          "fly_validation_average_precision": 0.9558143156595741
+        },
+        {
+          "baseline_validation_average_precision": 0.9777717449154396,
+          "epoch": 24,
+          "fly_validation_average_precision": 0.9558496790077197
+        },
+        {
+          "baseline_validation_average_precision": 0.9778135953870366,
+          "epoch": 25,
+          "fly_validation_average_precision": 0.9558867354854048
+        },
+        {
+          "baseline_validation_average_precision": 0.9778507570432091,
+          "epoch": 26,
+          "fly_validation_average_precision": 0.9559236172630055
+        },
+        {
+          "baseline_validation_average_precision": 0.9778865469598947,
+          "epoch": 27,
+          "fly_validation_average_precision": 0.9559549454913393
+        },
+        {
+          "baseline_validation_average_precision": 0.9779170508800181,
+          "epoch": 28,
+          "fly_validation_average_precision": 0.9559842704900745
+        },
+        {
+          "baseline_validation_average_precision": 0.9779471760000319,
+          "epoch": 29,
+          "fly_validation_average_precision": 0.9560169685487775
+        },
+        {
+          "baseline_validation_average_precision": 0.9779751064909076,
+          "epoch": 30,
+          "fly_validation_average_precision": 0.9560464547621679
+        },
+        {
+          "baseline_validation_average_precision": 0.9780008849417745,
+          "epoch": 31,
+          "fly_validation_average_precision": 0.9560717050050281
+        },
+        {
+          "baseline_validation_average_precision": 0.9780266793181948,
+          "epoch": 32,
+          "fly_validation_average_precision": 0.956098885600324
+        }
+      ],
+      "logit_temperature": {
+        "baseline": 3.510331707922589,
+        "fly": 4.677504963229782
+      },
+      "method": "same minibatch order and epoch budget; best validation AP selected separately; validation temperature baked into coefficients",
+      "selected_epoch": {
+        "baseline": 32,
+        "fly": 32
+      }
+    },
+    "target_fpr": 0.001,
+    "validation": {
+      "cutoff_inclusive": "2024-07-07",
+      "metadata_is_not_input": true,
+      "method": "latest whole collection weeks from official training files; no week spans both partitions",
+      "requested_cutoff": null,
+      "requested_validation_fraction": 0.2,
+      "test_policy": "official test and challenge never used for fitting, epoch selection, or thresholds",
+      "train_samples": 103793,
+      "validation_samples": 27973
+    }
+  },
+  "training_data_kind": "ember2024",
+  "training_dataset_id": "bb48c56f554f80d9722593562ce3e5310e7a91b214cbc28226cdb059f8546313",
+  "version": "0.5.0",
+  "warnings": []
+}

@@ -1,0 +1,14 @@
+{
+  "model_id": "e46dd62bf7f45f610e73b1ea4a5c8280c979cd3290a838be731a4fc770a3d72c:lightgbm",
+  "encoder_id": "flysec.ember2024-v3.json-vectorizer.v1",
+  "threshold": 0.9861611149802061,
+  "preprocessing": "raw-f32",
+  "file_types": [
+    "Win32",
+    "Win64",
+    "Dot_Net",
+    "APK",
+    "ELF",
+    "PDF"
+  ]
+}

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: flyscan / FlySec
+message: If you use this software or the released weights, cite it and the MaleCNS and EMBER2024 sources in THIRD_PARTY.md.
+type: software
+authors:
+  - name: FlySec contributors
+url: https://github.com/NegativeNine/flyscan
+repository-code: https://github.com/NegativeNine/flyscan
+license: MIT
+keywords:
+  - malware-research
+  - connectome
+  - EMBER2024
+  - MaleCNS
